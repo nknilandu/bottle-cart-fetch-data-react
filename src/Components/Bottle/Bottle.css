@@ -1,0 +1,24 @@
+.bottle-card{
+    border: 1px solid white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+    max-width: 150px;
+
+
+}
+.bottle-card img{
+    width: 150px;
+    height: 120px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.bottle-card p,  .bottle-card small{
+     max-width: 140px;
+     text-align: center;
+     margin-bottom: 10px;
+}

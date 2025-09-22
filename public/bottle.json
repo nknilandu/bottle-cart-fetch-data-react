@@ -1,0 +1,225 @@
+{
+  "products": [
+    {
+      "id": "WB001",
+      "name": "Stainless Steel Insulated Bottle 1L",
+      "brand": "AquaPure",
+      "capacity_ml": 1000,
+      "material": "Stainless Steel",
+      "color": "Matte Black",
+      "price_usd": 24.99,
+      "image_url": "https://images.pexels.com/photos/327090/pexels-photo-327090.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Double-wall insulated, keeps drinks cold for 24h or hot for 12h"
+    },
+    {
+      "id": "WB002",
+      "name": "Classic Bottle with Screw Cap 500ml",
+      "brand": "PureFlow",
+      "capacity_ml": 500,
+      "material": "Aluminum",
+      "color": "White",
+      "price_usd": 18.00,
+      "image_url": "https://images.pexels.com/photos/4000090/pexels-photo-4000090.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Minimalist design, travel-friendly"
+    },
+    {
+      "id": "WB003",
+      "name": "Outdoor Vacuum Bottle 750ml",
+      "brand": "TrailBlazer",
+      "capacity_ml": 750,
+      "material": "Stainless Steel",
+      "color": "Silver",
+      "price_usd": 27.50,
+      "image_url": "https://images.pexels.com/photos/1188649/pexels-photo-1188649.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Durable for hiking and camping"
+    },
+    {
+      "id": "WB004",
+      "name": "Bulk Plastic Water Bottles Pack",
+      "brand": "HydraBulk",
+      "capacity_ml": 1500,
+      "material": "Plastic (PET)",
+      "color": "Clear",
+      "price_usd": 9.99,
+      "image_url": "https://images.pexels.com/photos/2479095/pexels-photo-2479095.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Economy pack, everyday hydration"
+    },
+    {
+      "id": "WB005",
+      "name": "Everyday Carry Bottle 600ml",
+      "brand": "CitySip",
+      "capacity_ml": 600,
+      "material": "Plastic (BPA-free)",
+      "color": "Clear",
+      "price_usd": 12.50,
+      "image_url": "https://images.pexels.com/photos/1082960/pexels-photo-1082960.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Lightweight, good for commuting"
+    },
+    {
+      "id": "WB006",
+      "name": "White Travel Bottle 500ml",
+      "brand": "Nomad",
+      "capacity_ml": 500,
+      "material": "Aluminum",
+      "color": "White",
+      "price_usd": 20.00,
+      "image_url": "https://images.pexels.com/photos/3195774/pexels-photo-3195774.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Stylish travel bottle with carabiner loop"
+    },
+    {
+      "id": "WB007",
+      "name": "Sports Sipper 750ml",
+      "brand": "FitGear",
+      "capacity_ml": 750,
+      "material": "Plastic",
+      "color": "Blue",
+      "price_usd": 15.00,
+      "image_url": "https://images.pexels.com/photos/1126557/pexels-photo-1126557.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Sport-ready with flip-top cap"
+    },
+    {
+      "id": "WB008",
+      "name": "Pour & Serve Carafe",
+      "brand": "TablePour",
+      "capacity_ml": 1000,
+      "material": "Glass",
+      "color": "Clear",
+      "price_usd": 22.00,
+      "image_url": "https://images.pexels.com/photos/279947/pexels-photo-279947.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Good for table service and refills"
+    },
+    {
+      "id": "WB009",
+      "name": "Recycled Plastic Bottle 1L",
+      "brand": "EcoLoop",
+      "capacity_ml": 1000,
+      "material": "Recycled Plastic",
+      "color": "Multi",
+      "price_usd": 11.99,
+      "image_url": "https://images.pexels.com/photos/802221/pexels-photo-802221.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Made from recycled materials"
+    },
+    {
+      "id": "WB010",
+      "name": "Aluminum Climber Bottle 750ml",
+      "brand": "Summit",
+      "capacity_ml": 750,
+      "material": "Aluminum",
+      "color": "Purple",
+      "price_usd": 19.50,
+      "image_url": "https://images.pexels.com/photos/1342529/pexels-photo-1342529.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Rugged bottle for outdoor use"
+    },
+    {
+      "id": "WB011",
+      "name": "Hydration Jug with Timelines 2L",
+      "brand": "HydroMATE",
+      "capacity_ml": 2000,
+      "material": "Plastic",
+      "color": "Transparent",
+      "price_usd": 28.00,
+      "image_url": "https://images.pexels.com/photos/3766180/pexels-photo-3766180.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Large capacity with time markers"
+    },
+    {
+      "id": "WB012",
+      "name": "Kids Bottle with Straw 300ml",
+      "brand": "TinyTots",
+      "capacity_ml": 300,
+      "material": "Plastic",
+      "color": "Teal",
+      "price_usd": 13.50,
+      "image_url": "https://images.pexels.com/photos/1325711/pexels-photo-1325711.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Kid-friendly straw and spill-proof cap"
+    },
+    {
+      "id": "WB013",
+      "name": "Minimalist Glass Bottle 330ml",
+      "brand": "PureGlass",
+      "capacity_ml": 330,
+      "material": "Glass",
+      "color": "Clear",
+      "price_usd": 14.00,
+      "image_url": "https://images.pexels.com/photos/122803/pexels-photo-122803.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Elegant small glass bottle"
+    },
+    {
+      "id": "WB014",
+      "name": "Purple Outdoor Bottle 600ml",
+      "brand": "RockTrail",
+      "capacity_ml": 600,
+      "material": "Aluminum",
+      "color": "Purple",
+      "price_usd": 17.75,
+      "image_url": "https://images.pexels.com/photos/416528/pexels-photo-416528.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Compact bottle for day hikes"
+    },
+    {
+      "id": "WB015",
+      "name": "Fruit Infuser Bottle 1L",
+      "brand": "FruitFusion",
+      "capacity_ml": 1000,
+      "material": "Plastic + Infuser",
+      "color": "Clear",
+      "price_usd": 21.00,
+      "image_url": "https://images.pexels.com/photos/3766257/pexels-photo-3766257.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Add fruits for natural flavor"
+    },
+    {
+      "id": "WB016",
+      "name": "Clear Bottle in Use 750ml",
+      "brand": "OnMove",
+      "capacity_ml": 750,
+      "material": "Plastic",
+      "color": "Clear",
+      "price_usd": 13.00,
+      "image_url": "https://images.pexels.com/photos/3776811/pexels-photo-3776811.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Casual everyday use bottle"
+    },
+    {
+      "id": "WB017",
+      "name": "Gym Sipper 1L",
+      "brand": "FitFlow",
+      "capacity_ml": 1000,
+      "material": "Plastic",
+      "color": "Mint",
+      "price_usd": 16.50,
+      "image_url": "https://images.pexels.com/photos/1076333/pexels-photo-1076333.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Large gym bottle with easy-pour lid"
+    },
+    {
+      "id": "WB018",
+      "name": "Vintage-Style Glass Bottle 500ml",
+      "brand": "RetroGlass",
+      "capacity_ml": 500,
+      "material": "Glass",
+      "color": "Clear",
+      "price_usd": 18.00,
+      "image_url": "https://images.pexels.com/photos/593099/pexels-photo-593099.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Stylish retro look for home or cafe"
+    },
+    {
+      "id": "WB019",
+      "name": "Slim Reusable Bottle 600ml",
+      "brand": "SlimSip",
+      "capacity_ml": 600,
+      "material": "Aluminum",
+      "color": "Aqua",
+      "price_usd": 16.00,
+      "image_url": "https://images.pexels.com/photos/1000084/pexels-photo-1000084.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "description": "Slim shape fits cup holders"
+    },
+    {
+      "id": "WB020",
+      "name": "Red Plastic Bottle (Wikimedia sample)",
+      "brand": "Local",
+      "capacity_ml": 750,
+      "material": "Plastic",
+      "color": "Red",
+      "price_usd": 8.50,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Water_bottle_3.jpg",
+      "description": "Sample image from Wikimedia Commons (check attribution requirements)"
+    }
+  ],
+  "generated": "2025-09-22T12:00:00Z"
+}
